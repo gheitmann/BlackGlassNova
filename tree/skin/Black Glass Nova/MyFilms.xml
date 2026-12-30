@@ -698,7 +698,7 @@
 		</control>
 		<control>
 			<type>imagelist</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1235</posX>
 			<posY>685</posY>
 			<width>302</width>
